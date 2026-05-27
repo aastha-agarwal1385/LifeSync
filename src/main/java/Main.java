@@ -1,10 +1,11 @@
-import db.DBConnection;
+import ui.MainMenu;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        DBConnection.getConnection();
+        MainMenu menu = new MainMenu();
 
+        menu.start();
     }
 }
